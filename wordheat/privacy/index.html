@@ -4,208 +4,340 @@
   <meta charset="UTF-8" />
   <title>WordHeat – Privacy Policy</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --bg-card: #141a2b;
+      --accent: #ff7a3c;
+      --accent-soft: rgba(255, 122, 60, 0.15);
+      --text-main: #f5f7ff;
+      --text-muted: #a4afc6;
+      --border-subtle: #232b3f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+      background: radial-gradient(circle at top, #18243b 0, #050814 55%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .page {
+      min-height: 100vh;
+      padding: 32px 16px 48px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 900px;
+      background: var(--bg-card);
+      border-radius: 18px;
+      padding: 28px 22px 32px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+    }
+
+    @media (min-width: 768px) {
+      .card {
+        padding: 36px 40px 40px;
+      }
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 122, 60, 0.4);
+      margin-bottom: 10px;
+    }
+
+    .label-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px rgba(255, 122, 60, 0.7);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 0 0 4px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .meta span {
+      display: inline-block;
+      margin-right: 16px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border-subtle);
+      margin: 20px 0;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 20px 0 8px;
+    }
+
+    p {
+      margin: 6px 0 10px;
+      color: var(--text-main);
+    }
+
+    ul {
+      margin: 6px 0 12px 20px;
+      padding-left: 14px;
+      color: var(--text-main);
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .section-num {
+      font-weight: 600;
+      color: var(--accent);
+      margin-right: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+  </style>
 </head>
 <body>
-  <h1>WordHeat – Privacy Policy</h1>
-  <p><em>Effective Date: {{Insert Date}}</em></p>
-
-
-WordHeat – Privacy Policy
-
-Effective Date: 11/12/25
-Last Updated: {11/12/25
-
-WordHeat (“we,” “us,” or “our”) respects your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your information when you use the WordHeat mobile game and related features (“App”).
-
-By using WordHeat, you agree to the practices described in this Privacy Policy.
-
-⸻
-
-1. Information We Collect
-
-We collect only the minimum information needed to operate the game, improve performance, and provide features such as cloud saves and ads.
-
-A. Account Information (Optional)
-
-If you sign in using Apple, Google, or email, we may collect:
-  • Display name or nickname
-  • Email address (if provided by the sign-in provider)
-  • Authentication identifier (from the provider)
-
-Guest players do not provide personal information.
-
-B. Gameplay Information
-
-We collect gameplay-related data, including:
-  • Game progress, statistics, scores
-  • Hints used, credits, streaks
-  • Session data and performance metrics
-
-C. Device & App Information
-
-Collected automatically:
-  • Device model, operating system version
-  • App version, language, country (based on IP)
-  • Crash logs and diagnostic data
-  • Non-precise IP address (for security, analytics, and basic region detection)
-
-D. Advertising Identifiers
-
-If you view ads, our ad partners (e.g., Google AdMob) may collect:
-  • Advertising ID (IDFA / GAID)
-  • General device data
-  • Ad interaction metrics
-
-You can reset or disable the advertising identifier in your device settings.
-
-E. Cookies & Tracking Technologies
-
-We may use local storage and analytics tools for gameplay saving, session management, and debugging.
-We do not use cross-site tracking.
-
-⸻
-
-2. How We Use Your Information
-
-We use your information to:
-  • Operate and maintain the WordHeat game
-  • Save progress, settings, and account data
-  • Provide ads and reward-based ad features
-  • Improve app performance and fix bugs
-  • Prevent fraud or abuse
-  • Analyze gameplay trends and usage
-  • Sync cloud data for logged-in users
-
-We do not sell personal information.
-
-⸻
-
-3. How We Share Your Information
-
-We may share limited information with the following:
-
-A. Service Providers
-
-Including:
-  • Supabase (authentication, database, cloud storage)
-  • Analytics services
-  • Ad partners (Google AdMob)
-
-These providers process data only on our behalf.
-
-B. Legal Requirements
-
-We may disclose information if required to:
-  • Comply with law or legal processes
-  • Protect our rights, users, or the public
-  • Investigate fraud or security issues
-
-C. Business Transfers
-
-If we undergo a merger, acquisition, or asset sale, your information may be transferred.
-
-We do NOT share:
-  • Contacts
-  • Photos
-  • Precise location
-
-⸻
-
-4. Advertising & Children’s Privacy
-
-Advertising
-
-Ads in WordHeat are provided by third-party networks. These partners may use the device’s advertising ID to:
-  • Deliver ads
-  • Measure ad effectiveness
-  • Limit ad frequency
-
-You can disable personalized ads in device settings:
-  • iOS: Settings → Privacy & Security → Tracking
-  • Android: Settings → Google → Ads
-
-Children
-
-WordHeat is not directed to children under 13.
-We do not knowingly collect personal information from children under 13.
-
-If you believe a child has provided personal data, contact us and we will delete it.
-
-⸻
-
-5. Your Privacy Rights
-
-Depending on your region, you may have rights such as:
-  • Access to your data
-  • Correction of inaccurate data
-  • Requesting deletion of your account and data
-  • Opting out of personalized advertising
-  • Withdrawing consent where applicable
-
-To exercise these rights, contact us at: support@eloiseai.net
-
-⸻
-
-6. Account & Data Deletion
-
-You may request deletion of your WordHeat account and associated data at any time by:
-  • Using the in-app “Delete My Account” feature (if available), or
-  • Contacting us at support@eloiseai.net
-
-When deleting your account, we will:
-  • Remove your account data
-  • Remove or anonymize gameplay data
-  • Remove cloud saves and history
-  • Invalidate active sessions
-
-Guest users can delete local data by uninstalling the app.
-
-⸻
-
-7. Data Security
-
-We use reasonable physical, technical, and administrative safeguards to protect your information, including:
-  • Encrypted network communication (HTTPS)
-  • Secure authentication
-  • Limited internal access
-
-However, no security system is 100% secure.
-Please notify us immediately if you suspect unauthorized access.
-
-⸻
-
-8. Data Retention
-
-We retain data only as long as needed for gameplay and operational purposes.
-When data is no longer needed, we securely delete or anonymize it.
-
-Guest data stored locally is deleted when the app is uninstalled.
-
-⸻
-
-9. International Data Transfers
-
-Your information may be processed in the United States or other countries where our service providers operate.
-These countries may have different data protection laws.
-
-By using the App, you consent to the transfer of your data outside your region.
-
-⸻
-
-10. Changes to This Policy
-
-We may update this Privacy Policy periodically.
-When changes are significant, we will update the “Last Updated” date and may provide in-app notifications.
-
-Your continued use of WordHeat means you accept the updated policy.
-
-⸻
-
-11. Contact Us
-
-If you have any questions or privacy requests, please contact us:
-
-WordHeat Support
-Email: support@eloiseai.net
+  <main class="page">
+    <article class="card">
+      <div class="label">
+        <span class="label-dot"></span>
+        WordHeat • Legal
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">How WordHeat collects, uses, and protects your data.</p>
+
+      <div class="meta">
+        <span><strong>Effective Date:</strong> 11/12/2025</span>
+        <span><strong>Last Updated:</strong> 11/12/2025</span>
+      </div>
+
+      <p>
+        WordHeat (“we,” “us,” or “our”) respects your privacy. This Privacy Policy explains
+        how we collect, use, disclose, and protect your information when you use the WordHeat
+        mobile game and related features (“App”).
+      </p>
+
+      <p>
+        By using WordHeat, you agree to the practices described in this Privacy Policy.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">1.</span>Information We Collect</h2>
+      <p>
+        We collect only the minimum information needed to operate the game, improve performance,
+        and provide features such as cloud saves and ads.
+      </p>
+
+      <h3>A. Account Information (Optional)</h3>
+      <p>If you sign in using Apple, Google, or email:</p>
+      <ul>
+        <li>Display name or nickname</li>
+        <li>Email address (if provided by the sign-in provider)</li>
+        <li>Authentication identifier</li>
+      </ul>
+      <p>Guest players do not provide personal information.</p>
+
+      <h3>B. Gameplay Information</h3>
+      <ul>
+        <li>Game progress, statistics, scores</li>
+        <li>Hints used, credits, streaks</li>
+        <li>Session data and performance metrics</li>
+      </ul>
+
+      <h3>C. Device & App Information</h3>
+      <ul>
+        <li>Device model & OS version</li>
+        <li>App version, language, region</li>
+        <li>Crash logs & diagnostic data</li>
+        <li>Non-precise IP address</li>
+      </ul>
+
+      <h3>D. Advertising Identifiers</h3>
+      <p>Ad partners (e.g., Google AdMob) may collect:</p>
+      <ul>
+        <li>IDFA / GAID</li>
+        <li>General device data</li>
+        <li>Ad interaction metrics</li>
+      </ul>
+
+      <h3>E. Cookies & Tracking</h3>
+      <p>
+        We use local storage and analytics for gameplay saving, session management, and debugging.
+        We do not use cross-site tracking.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">2.</span>How We Use Your Information</h2>
+      <ul>
+        <li>Operate and maintain the game</li>
+        <li>Save progress and account data</li>
+        <li>Provide rewarded ads</li>
+        <li>Improve performance and fix bugs</li>
+        <li>Prevent fraud or abuse</li>
+        <li>Analyze gameplay trends</li>
+        <li>Sync cloud data</li>
+      </ul>
+      <p><strong>We do not sell personal information.</strong></p>
+
+      <hr />
+
+      <h2><span class="section-num">3.</span>How We Share Information</h2>
+
+      <h3>A. Service Providers</h3>
+      <p>Including:</p>
+      <ul>
+        <li>Supabase (authentication & storage)</li>
+        <li>Analytics tools</li>
+        <li>Ad partners (Google AdMob)</li>
+      </ul>
+
+      <h3>B. Legal Requirements</h3>
+      <ul>
+        <li>Comply with laws or process</li>
+        <li>Protect rights or safety</li>
+        <li>Investigate fraud</li>
+      </ul>
+
+      <h3>C. Business Transfers</h3>
+      <p>Your information may be transferred if we undergo a merger or acquisition.</p>
+
+      <p><strong>We do NOT collect or share:</strong></p>
+      <ul>
+        <li>Contacts</li>
+        <li>Photos</li>
+        <li>Precise location</li>
+      </ul>
+
+      <hr />
+
+      <h2><span class="section-num">4.</span>Advertising & Children’s Privacy</h2>
+
+      <h3>Advertising</h3>
+      <p>Ad networks may use device identifiers to deliver and measure ads.</p>
+
+      <h3>Children</h3>
+      <p>
+        WordHeat is not directed to children under 13 and we do not knowingly collect data from them.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">5.</span>Your Privacy Rights</h2>
+      <p>You may have rights to:</p>
+      <ul>
+        <li>Access your data</li>
+        <li>Request deletion</li>
+        <li>Correct inaccurate information</li>
+        <li>Opt out of personalized ads</li>
+      </ul>
+      <p>
+        Contact us at <a href="mailto:support@eloiseai.net">support@eloiseai.net</a>.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">6.</span>Account & Data Deletion</h2>
+      <p>You may delete your account by:</p>
+      <ul>
+        <li>Using the in-app delete option (if available)</li>
+        <li>Emailing support@eloiseai.net</li>
+      </ul>
+
+      <hr />
+
+      <h2><span class="section-num">7.</span>Data Security</h2>
+      <p>
+        We use reasonable safeguards including HTTPS, secure auth, and limited access.
+        No method is 100% secure.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">8.</span>Data Retention</h2>
+      <p>
+        We retain data only as needed. Guest data is removed when the app is uninstalled.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">9.</span>International Data Transfers</h2>
+      <p>
+        Your data may be processed in the United States or other countries. By using WordHeat,
+        you consent to this transfer.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">10.</span>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy. Continued use of WordHeat means you accept updates.
+      </p>
+
+      <hr />
+
+      <h2><span class="section-num">11.</span>Contact Us</h2>
+      <p>
+        <strong>WordHeat Support</strong><br />
+        Email:
+        <a href="mailto:support@eloiseai.net">support@eloiseai.net</a>
+      </p>
+
+      <div class="footer-note">
+        WordHeat • Privacy Policy • Last Updated: 11/12/2025
+      </div>
+    </article>
+  </main>
 </body>
 </html>
